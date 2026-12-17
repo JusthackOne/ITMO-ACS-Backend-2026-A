@@ -109,6 +109,7 @@ export function useSwagger(
             swaggerUi.serve,
             swaggerUi.setup(gateway ? undefined : spec, {
                 customSiteTitle: 'Rental Service API',
+                explorer: gateway,
                 swaggerOptions: {
                     ...(gateway ? { urls, validatorUrl: null } : {}),
                     persistAuthorization: true,
