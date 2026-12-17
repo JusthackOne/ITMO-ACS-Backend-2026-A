@@ -15,7 +15,7 @@ export function useSwagger(
     try {
         const schemas = validationMetadatasToSchemas({
             classTransformerMetadataStorage: defaultMetadataStorage,
-            refPointerPrefix: '#/definitions/',
+            refPointerPrefix: '#/components/schemas/',
         });
 
         const storage = getMetadataArgsStorage();

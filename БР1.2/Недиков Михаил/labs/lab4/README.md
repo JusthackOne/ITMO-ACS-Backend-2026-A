@@ -34,3 +34,14 @@
    ```
 
 4. Проверить внешний адрес `http://<PUBLIC_IP>/`, Swagger по маршруту `/docs/` и список объектов аренды по маршруту `/api/properties`. Для `/api/users/me` без авторизации ожидается `401`, для `/api/internal/properties/1` — `404`.
+
+## Документация API
+
+На `/docs/` переключатель **Select a definition** открывает документацию четырёх сервисов. **Try it out** отправляет запросы через публичный Nginx. Для защищённых операций можно передать JWT через **Authorize**.
+
+| Сервис | OpenAPI JSON |
+| --- | --- |
+| Авторизация и пользователи | `/docs-json` |
+| Объекты аренды | `/docs/specs/properties.json` |
+| Бронирования и заявки | `/docs/specs/bookings.json` |
+| Переписка, оплата и отзывы | `/docs/specs/engagement.json` |

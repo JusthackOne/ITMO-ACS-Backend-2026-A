@@ -23,6 +23,10 @@ check() {
 }
 
 check /docs/ 200
+check /docs-json 200
+check /docs/specs/properties.json 200
+check /docs/specs/bookings.json 200
+check /docs/specs/engagement.json 200
 check /api/properties 200
 check /api/users/me 401
 check /api/bookings/my 401
