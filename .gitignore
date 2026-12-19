@@ -5,3 +5,8 @@ node_modules/
 *~
 *.bak
 .env
+
+.vscode/
+.rabbitmq.env
+.postgres.env
+.postgres.env.*
